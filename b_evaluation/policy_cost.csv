@@ -1,0 +1,5 @@
+﻿model,policy,tn,fp,fn,tp,total_cost,cost_per100,diff_per100,ci_low,ci_high
+RF,Persistence,35,19,19,110,57,31.147541,3.82513661,-5.46448087,12.568306
+RF,Default 0.50,35,19,23,106,65,35.5191257,8.19672131,-1.63934426,20.2185792
+RF,Single threshold,18,36,7,122,50,27.3224044,0,0,0
+RF,State-specific thresholds,17,37,6,123,49,26.7759563,-0.546448087,-3.27868852,1.63934426

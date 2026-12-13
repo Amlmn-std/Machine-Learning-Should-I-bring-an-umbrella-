@@ -1,0 +1,17 @@
+﻿policy,transition,n,correct,rate
+Persistence,Dry to dry,35,35,1
+Persistence,Dry to wet,19,0,0
+Persistence,Wet to dry,19,0,0
+Persistence,Wet to wet,110,110,1
+Default 0.50,Dry to dry,35,26,0.742857143
+Default 0.50,Dry to wet,19,8,0.421052632
+Default 0.50,Wet to dry,19,9,0.473684211
+Default 0.50,Wet to wet,110,98,0.890909091
+Single threshold,Dry to dry,35,17,0.485714286
+Single threshold,Dry to wet,19,14,0.736842105
+Single threshold,Wet to dry,19,1,0.0526315789
+Single threshold,Wet to wet,110,108,0.981818182
+State-specific thresholds,Dry to dry,35,17,0.485714286
+State-specific thresholds,Dry to wet,19,14,0.736842105
+State-specific thresholds,Wet to dry,19,0,0
+State-specific thresholds,Wet to wet,110,109,0.990909091

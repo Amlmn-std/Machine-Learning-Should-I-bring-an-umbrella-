@@ -1,0 +1,7 @@
+﻿model,n,correct,accuracy
+B lagged baseline,183,131,0.715846995
+Today persistence,183,145,0.792349727
+LR,183,133,0.726775956
+RF,183,141,0.770491803
+XGBoost,183,139,0.759562842
+LightGBM,183,139,0.759562842
